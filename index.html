@@ -64,7 +64,18 @@ box-shadow:0 9px 25px #75486c25;
 .gift{font-size:60px;display:block;margin:12px;animation:bob 2.5s infinite}
 .progress{position:fixed;bottom:0;left:0;height:4px;background:linear-gradient(90deg,#d98db8,#8064aa);width:0;z-index:25;transition:width .4s}
 .step{font:11px Arial;letter-spacing:2px;color:#a0789c;margin-top:18px}
-@media(min-width:600px){.card{padding:42px 40px}.heroArt{height:270px}.functionArt{height:255px}}
+@media(max-width:599px){
+.heroArt{
+height:auto;
+max-height:300px;
+object-fit:contain;
+width:100%;
+}
+.heroTitle{
+font-size:32px;
+line-height:1.2;
+}
+}
 </style>
 </head>
 <body>
