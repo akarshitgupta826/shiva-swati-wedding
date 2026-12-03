@@ -80,7 +80,7 @@ line-height:1.2;
 </head>
 <body>
 <div id="musicBar"><button id="musicBtn" onclick="toggleMusic()">♫ Play music</button><span id="musicHint">Add your MP3 to the folder</span></div>
-<audio id="weddingAudio" loop preload="none" src="wedding-song.mp3"></audio>
+<audio id="weddingAudio" loop preload="none" src="jeevansathi-hum.mp3"></audio>
 <div class="progress" id="progress"></div>
 
 <section class="scene active" id="s0">
@@ -137,9 +137,9 @@ line-height:1.2;
  <div class="card"><div class="content">
   <div class="kicker">The big day is here</div><div class="ornament">💐 ✨ 💐</div>
   <img class="functionArt" src="assets/varmala-landscape.png" alt="Varmala ceremony">
-  <h2>Wedding & Baraat</h2><div class="date">9 March 2027</div>
+  <h2>wedding </h2><div class="date">9 March 2027</div>
   <p>Join us as Shiva and Swati begin their beautiful new journey together.</p>
-  <p class="script">Dhol, shehnai aur khushiyon bhari shaam!</p>
+  <p class="script">Dhol, shehnai aur khushiyon bhari shaam! Aane ko na bhulna </p>
   <div class="btnrow"><button class="btn light" onclick="prev()">← Back</button><button class="btn" onclick="next()">Next Gift&nbsp; →</button></div>
   <div class="step">GIFT 5 OF 8</div>
  </div></div>
@@ -152,7 +152,7 @@ line-height:1.2;
   <div class="count" id="countdown"></div>
   <div class="venuebox"><div style="font-size:36px">📍</div><div class="kicker">Wedding venue</div>
    <h2 style="font-size:29px">Shanti Marriage Garden</h2>
-   <p>Civil Lines, Tanda Road<br>Ajhuwa, Kaushambi, Uttar Pradesh</p>
+   <p>Civil Lines, Tanda Road<br>Ajhuwa, Kaushambi</p>
    <a class="btn" style="display:inline-block;text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shanti+Marriage+Garden+Civil+Lines+Tanda+Road+Ajhuwa+Kaushambi">Get Directions&nbsp; ↗</a>
   </div>
   <div class="btnrow"><button class="btn light" onclick="prev()">← Back</button><button class="btn" onclick="next()">Next Gift&nbsp; →</button></div>
@@ -195,7 +195,7 @@ async function startMusic(){
  try{
   await audio.play();
   musicBtn.textContent="Ⅱ Pause music";
-  hint.textContent="Wedding music playing";
+  hint.textContent="Jeevan sathi hum";
   return true;
  }catch(e){
   hint.textContent="Add wedding-song.mp3 to this folder";
